@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://open.spotify.com/playlist/7ldZ7Iax8ifAKKalSLi9B0?si=86b98fbc735f40f2",
+      "permanent": true
+    }
+  ]
+}
